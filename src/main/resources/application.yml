@@ -1,0 +1,45 @@
+spring:
+  application:
+    name: cloud_filestorage
+    defaultMaxFilesLimit: 100
+
+  datasource:
+    url: jdbc:postgresql://postgresql:5432/postgres
+    username: postgres
+    password: gjcnuhz
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: true
+
+  liquibase:
+    enabled: true
+    change-log: classpath:/db/changelog/db.changelog-master.xml
+
+servlet:
+  multipart:
+    enabled: true
+    max-file-size: 10MB
+    max-request-size: 10MB
+
+jwt:
+  secret: cec94c652a1572a810a7abb5a4736ebf544209536e2ece5618a28a09de27f6432f8336287461e50e10b9912deb84e71cf732f3e2d92cbf7403249965d317a391
+  expiration: 600000
+
+  logging:
+    level:
+      ru.nelology.diplom.cloud_filestorage: DEBUG
+      ru.nelology.diplom.cloud_filestorage.controller: DEBUG
+      ru.nelology.diplom.cloud_filestorage.service: DEBUG
+      root: INFO
+    pattern:
+      console: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+      file: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+    file:
+      name: ./logs/application.log
+    logback:
+      rollingpolicy:
+        max-file-size: 10MB
+        max-history: 30

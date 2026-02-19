@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                   https://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+    <changeSet id="0" author="goodoker">
+        <sqlFile path="db/migration/v-0.0.1/create_table_users.sql"/>
+    </changeSet>
+
+    <changeSet id="1" author="goodoker">
+        <sqlFile path="db/migration/v-0.0.1/create_table_authorities.sql"/>
+    </changeSet>
+
+    <changeSet id="2" author="goodoker">
+        <sqlFile path="db/migration/v-0.0.1/create_table_users_authorities.sql"/>
+    </changeSet>
+
+    <changeSet id="3" author="goodoker">
+        <sqlFile path="db/migration/v-0.0.1/create_table_revoked_tokens.sql"/>
+    </changeSet>
+
+    <changeSet id="4" author="goodoker">
+        <sqlFile path="db/migration/v-0.0.1/fill_users_initial_data.sql"/>
+    </changeSet>
+
+    <changeSet id="5" author="goodoker">
+        <sqlFile path="db/migration/v-0.0.1/fill_authorities_initial_data.sql"/>
+    </changeSet>
+
+    <changeSet id="6" author="goodoker">
+        <sqlFile path="db/migration/v-0.0.1/fill_users_authorities_initial_data.sql"/>
+    </changeSet>
+
+</databaseChangeLog>

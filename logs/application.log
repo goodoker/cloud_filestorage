@@ -1,0 +1,191 @@
+2026-02-19T18:07:12.932+05:00  INFO 12788 --- [cloud_filestorage] [main] r.n.d.c.CloudFilestorageApplicationTests : Starting CloudFilestorageApplicationTests using Java 24.0.1 with PID 12788 (started by Евгений in D:\Download\hgf\cloud_filestorage-main)
+2026-02-19T18:07:12.943+05:00 DEBUG 12788 --- [cloud_filestorage] [main] r.n.d.c.CloudFilestorageApplicationTests : Running with Spring Boot v3.5.6, Spring v6.2.11
+2026-02-19T18:07:12.944+05:00  INFO 12788 --- [cloud_filestorage] [main] r.n.d.c.CloudFilestorageApplicationTests : No active profile set, falling back to 1 default profile: "default"
+2026-02-19T18:07:13.723+05:00  INFO 12788 --- [cloud_filestorage] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-19T18:07:13.800+05:00  INFO 12788 --- [cloud_filestorage] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 59 ms. Found 3 JPA repository interfaces.
+2026-02-19T18:07:14.320+05:00  INFO 12788 --- [cloud_filestorage] [main] org.testcontainers.images.PullPolicy     : Image pull policy will be performed by: DefaultPullPolicy()
+2026-02-19T18:07:14.324+05:00  INFO 12788 --- [cloud_filestorage] [main] o.t.utility.ImageNameSubstitutor         : Image name substitution will be performed by: DefaultImageNameSubstitutor (composite of 'ConfigurationFileImageNameSubstitutor' and 'PrefixingImageNameSubstitutor')
+2026-02-19T18:07:14.367+05:00  INFO 12788 --- [cloud_filestorage] [main] org.testcontainers.DockerClientFactory   : Testcontainers version: 1.21.3
+2026-02-19T18:07:14.545+05:00  INFO 12788 --- [cloud_filestorage] [main] o.t.d.DockerClientProviderStrategy       : Loaded org.testcontainers.dockerclient.NpipeSocketClientProviderStrategy from ~/.testcontainers.properties, will try it first
+2026-02-19T18:07:14.821+05:00  INFO 12788 --- [cloud_filestorage] [main] o.t.d.DockerClientProviderStrategy       : Found Docker environment with local Npipe socket (npipe:////./pipe/docker_engine)
+2026-02-19T18:07:14.822+05:00  INFO 12788 --- [cloud_filestorage] [main] org.testcontainers.DockerClientFactory   : Docker host IP address is localhost
+2026-02-19T18:07:14.838+05:00  INFO 12788 --- [cloud_filestorage] [main] org.testcontainers.DockerClientFactory   : Connected to docker: 
+  Server Version: 28.5.1
+  API Version: 1.51
+  Operating System: Docker Desktop
+  Total Memory: 7860 MB
+  Labels: 
+    com.docker.desktop.address=npipe://\\.\pipe\docker_cli
+2026-02-19T18:07:14.953+05:00  INFO 12788 --- [cloud_filestorage] [main] tc.testcontainers/ryuk:0.12.0            : Creating container for image: testcontainers/ryuk:0.12.0
+2026-02-19T18:07:15.024+05:00  INFO 12788 --- [cloud_filestorage] [main] o.t.utility.RegistryAuthLocator          : Credential helper/store (docker-credential-desktop) does not have credentials for https://index.docker.io/v1/
+2026-02-19T18:07:15.177+05:00  INFO 12788 --- [cloud_filestorage] [main] tc.testcontainers/ryuk:0.12.0            : Container testcontainers/ryuk:0.12.0 is starting: 476318acb639db4f669b257b9046515d48b6bdd1f1e7e4ad4c1f32b014792716
+2026-02-19T18:07:15.637+05:00  INFO 12788 --- [cloud_filestorage] [main] tc.testcontainers/ryuk:0.12.0            : Container testcontainers/ryuk:0.12.0 started in PT0.6841493S
+2026-02-19T18:07:15.646+05:00  INFO 12788 --- [cloud_filestorage] [main] o.t.utility.RyukResourceReaper           : Ryuk started - will monitor and terminate Testcontainers containers on JVM exit
+2026-02-19T18:07:15.647+05:00  INFO 12788 --- [cloud_filestorage] [main] org.testcontainers.DockerClientFactory   : Checking the system...
+2026-02-19T18:07:15.648+05:00  INFO 12788 --- [cloud_filestorage] [main] org.testcontainers.DockerClientFactory   : ✔︎ Docker server version should be at least 1.6.0
+2026-02-19T18:07:15.649+05:00  INFO 12788 --- [cloud_filestorage] [main] tc.postgres:latest                       : Creating container for image: postgres:latest
+2026-02-19T18:07:15.774+05:00  INFO 12788 --- [cloud_filestorage] [main] tc.postgres:latest                       : Container postgres:latest is starting: dfd04899fa214f8bed95499f433b0633f0e2e941781c29614c109e1b1f41684c
+2026-02-19T18:07:18.212+05:00  INFO 12788 --- [cloud_filestorage] [main] tc.postgres:latest                       : Container postgres:latest started in PT2.5632379S
+2026-02-19T18:07:18.213+05:00  INFO 12788 --- [cloud_filestorage] [main] tc.postgres:latest                       : Container is started (JDBC URL: jdbc:postgresql://localhost:52431/test?loggerLevel=OFF)
+2026-02-19T18:07:18.673+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.database                       : Set default schema name to public
+2026-02-19T18:07:19.024+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.changelog                      : Creating database history table with name: public.databasechangelog
+2026-02-19T18:07:19.050+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.changelog                      : Reading from public.databasechangelog
+2026-02-19T18:07:19.067+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.snapshot                       : Creating snapshot
+2026-02-19T18:07:19.133+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.lockservice                    : Successfully acquired change log lock
+2026-02-19T18:07:19.134+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.command                        : Using deploymentId: 1506438389
+2026-02-19T18:07:19.137+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.changelog                      : Reading from public.databasechangelog
+2026-02-19T18:07:19.149+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.ui                             : Running Changeset: db/migration/v-0.0.1/changelog_v-0-0-1_cumulative.xml::0::goodoker
+2026-02-19T18:07:19.167+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.changelog                      : SQL in file db/migration/v-0.0.1/create_table_users.sql executed
+2026-02-19T18:07:19.169+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.changelog                      : ChangeSet db/migration/v-0.0.1/changelog_v-0-0-1_cumulative.xml::0::goodoker ran successfully in 19ms
+2026-02-19T18:07:19.177+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.ui                             : Running Changeset: db/migration/v-0.0.1/changelog_v-0-0-1_cumulative.xml::1::goodoker
+2026-02-19T18:07:19.183+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.changelog                      : SQL in file db/migration/v-0.0.1/create_table_authorities.sql executed
+2026-02-19T18:07:19.185+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.changelog                      : ChangeSet db/migration/v-0.0.1/changelog_v-0-0-1_cumulative.xml::1::goodoker ran successfully in 8ms
+2026-02-19T18:07:19.190+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.ui                             : Running Changeset: db/migration/v-0.0.1/changelog_v-0-0-1_cumulative.xml::2::goodoker
+2026-02-19T18:07:19.198+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.changelog                      : SQL in file db/migration/v-0.0.1/create_table_users_authorities.sql executed
+2026-02-19T18:07:19.199+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.changelog                      : ChangeSet db/migration/v-0.0.1/changelog_v-0-0-1_cumulative.xml::2::goodoker ran successfully in 9ms
+2026-02-19T18:07:19.203+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.ui                             : Running Changeset: db/migration/v-0.0.1/changelog_v-0-0-1_cumulative.xml::3::goodoker
+2026-02-19T18:07:19.210+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.changelog                      : SQL in file db/migration/v-0.0.1/create_table_revoked_tokens.sql executed
+2026-02-19T18:07:19.212+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.changelog                      : ChangeSet db/migration/v-0.0.1/changelog_v-0-0-1_cumulative.xml::3::goodoker ran successfully in 9ms
+2026-02-19T18:07:19.216+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.ui                             : Running Changeset: db/migration/v-0.0.1/changelog_v-0-0-1_cumulative.xml::4::goodoker
+2026-02-19T18:07:19.220+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.changelog                      : SQL in file db/migration/v-0.0.1/fill_users_initial_data.sql executed
+2026-02-19T18:07:19.221+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.changelog                      : ChangeSet db/migration/v-0.0.1/changelog_v-0-0-1_cumulative.xml::4::goodoker ran successfully in 5ms
+2026-02-19T18:07:19.226+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.ui                             : Running Changeset: db/migration/v-0.0.1/changelog_v-0-0-1_cumulative.xml::5::goodoker
+2026-02-19T18:07:19.232+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.changelog                      : SQL in file db/migration/v-0.0.1/fill_authorities_initial_data.sql executed
+2026-02-19T18:07:19.234+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.changelog                      : ChangeSet db/migration/v-0.0.1/changelog_v-0-0-1_cumulative.xml::5::goodoker ran successfully in 8ms
+2026-02-19T18:07:19.239+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.ui                             : Running Changeset: db/migration/v-0.0.1/changelog_v-0-0-1_cumulative.xml::6::goodoker
+2026-02-19T18:07:19.247+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.changelog                      : SQL in file db/migration/v-0.0.1/fill_users_authorities_initial_data.sql executed
+2026-02-19T18:07:19.249+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.changelog                      : ChangeSet db/migration/v-0.0.1/changelog_v-0-0-1_cumulative.xml::6::goodoker ran successfully in 10ms
+2026-02-19T18:07:19.258+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.util                           : UPDATE SUMMARY
+2026-02-19T18:07:19.259+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.util                           : Run:                          7
+2026-02-19T18:07:19.259+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.util                           : Previously run:               0
+2026-02-19T18:07:19.259+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.util                           : Filtered out:                 0
+2026-02-19T18:07:19.259+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.util                           : -------------------------------
+2026-02-19T18:07:19.259+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.util                           : Total change sets:            7
+2026-02-19T18:07:19.259+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.util                           : Update summary generated
+2026-02-19T18:07:19.262+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.command                        : Update command completed successfully.
+2026-02-19T18:07:19.262+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.ui                             : Liquibase: Update has been successful. Rows affected: 13
+2026-02-19T18:07:19.268+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.lockservice                    : Successfully released change log lock
+2026-02-19T18:07:19.271+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.command                        : Command execution complete
+2026-02-19T18:07:20.647+05:00  INFO 12788 --- [cloud_filestorage] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-02-19T18:07:20.698+05:00  INFO 12788 --- [cloud_filestorage] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2026-02-19T18:07:20.732+05:00  INFO 12788 --- [cloud_filestorage] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-02-19T18:07:20.993+05:00  INFO 12788 --- [cloud_filestorage] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-19T18:07:21.036+05:00  INFO 12788 --- [cloud_filestorage] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-02-19T18:07:21.059+05:00  INFO 12788 --- [cloud_filestorage] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@8961e55
+2026-02-19T18:07:21.060+05:00  INFO 12788 --- [cloud_filestorage] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-02-19T18:07:21.127+05:00  INFO 12788 --- [cloud_filestorage] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 18.2
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-02-19T18:07:21.966+05:00  INFO 12788 --- [cloud_filestorage] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-19T18:07:21.968+05:00  INFO 12788 --- [cloud_filestorage] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-19T18:07:22.342+05:00  INFO 12788 --- [cloud_filestorage] [main] r.n.d.c.service.RevokenTokenServiceImpl  : Revoked tokens set is empty
+2026-02-19T18:07:22.445+05:00  WARN 12788 --- [cloud_filestorage] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-19T18:07:22.689+05:00  INFO 12788 --- [cloud_filestorage] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name userDetailsServiceImpl
+2026-02-19T18:07:23.140+05:00  INFO 12788 --- [cloud_filestorage] [main] r.n.d.c.CloudFilestorageApplicationTests : Started CloudFilestorageApplicationTests in 10.64 seconds (process running for 11.946)
+2026-02-19T18:07:23.466+05:00  INFO 12788 --- [cloud_filestorage] [main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [ru.nelology.diplom.cloud_filestorage.LoginIntegrationTest]: LoginIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-02-19T18:07:23.477+05:00  INFO 12788 --- [cloud_filestorage] [main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration ru.nelology.diplom.cloud_filestorage.CloudFilestorageApplication for test class ru.nelology.diplom.cloud_filestorage.LoginIntegrationTest
+2026-02-19T18:07:23.483+05:00  INFO 12788 --- [cloud_filestorage] [main] tc.postgres:latest                       : Creating container for image: postgres:latest
+2026-02-19T18:07:23.591+05:00  INFO 12788 --- [cloud_filestorage] [main] tc.postgres:latest                       : Container postgres:latest is starting: c2bd481c9c838dd42b76778c8dcdf6f45139fd000a40ade14d601c6c99b3ff8f
+2026-02-19T18:07:25.449+05:00  INFO 12788 --- [cloud_filestorage] [main] tc.postgres:latest                       : Container postgres:latest started in PT1.9666807S
+2026-02-19T18:07:25.459+05:00  INFO 12788 --- [cloud_filestorage] [main] tc.postgres:latest                       : Container is started (JDBC URL: jdbc:postgresql://localhost:52446/postgres?loggerLevel=OFF)
+2026-02-19T18:07:25.501+05:00  INFO 12788 --- [cloud_filestorage] [main] r.n.d.c.LoginIntegrationTest             : Starting LoginIntegrationTest using Java 24.0.1 with PID 12788 (started by Евгений in D:\Download\hgf\cloud_filestorage-main)
+2026-02-19T18:07:25.501+05:00 DEBUG 12788 --- [cloud_filestorage] [main] r.n.d.c.LoginIntegrationTest             : Running with Spring Boot v3.5.6, Spring v6.2.11
+2026-02-19T18:07:25.501+05:00  INFO 12788 --- [cloud_filestorage] [main] r.n.d.c.LoginIntegrationTest             : No active profile set, falling back to 1 default profile: "default"
+2026-02-19T18:07:25.685+05:00  INFO 12788 --- [cloud_filestorage] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-19T18:07:25.706+05:00  INFO 12788 --- [cloud_filestorage] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 19 ms. Found 3 JPA repository interfaces.
+2026-02-19T18:07:26.025+05:00  INFO 12788 --- [cloud_filestorage] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 0 (http)
+2026-02-19T18:07:26.037+05:00  INFO 12788 --- [cloud_filestorage] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-19T18:07:26.037+05:00  INFO 12788 --- [cloud_filestorage] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2026-02-19T18:07:26.087+05:00  INFO 12788 --- [cloud_filestorage] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-02-19T18:07:26.088+05:00  INFO 12788 --- [cloud_filestorage] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 583 ms
+2026-02-19T18:07:26.105+05:00  INFO 12788 --- [cloud_filestorage] [main] tc.postgres:latest                       : Creating container for image: postgres:latest
+2026-02-19T18:07:26.190+05:00  INFO 12788 --- [cloud_filestorage] [main] tc.postgres:latest                       : Container postgres:latest is starting: 558d467b7d517999dde8c1da0a4bc03f90c4a2d7533cebf9d49788389e39166d
+2026-02-19T18:07:28.057+05:00  INFO 12788 --- [cloud_filestorage] [main] tc.postgres:latest                       : Container postgres:latest started in PT1.951518S
+2026-02-19T18:07:28.057+05:00  INFO 12788 --- [cloud_filestorage] [main] tc.postgres:latest                       : Container is started (JDBC URL: jdbc:postgresql://localhost:52447/test?loggerLevel=OFF)
+2026-02-19T18:07:28.168+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.database                       : Set default schema name to public
+2026-02-19T18:07:28.218+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.changelog                      : Creating database history table with name: public.databasechangelog
+2026-02-19T18:07:28.228+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.changelog                      : Reading from public.databasechangelog
+2026-02-19T18:07:28.241+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.snapshot                       : Creating snapshot
+2026-02-19T18:07:28.280+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.lockservice                    : Successfully acquired change log lock
+2026-02-19T18:07:28.282+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.command                        : Using deploymentId: 1506438389
+2026-02-19T18:07:28.284+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.changelog                      : Reading from public.databasechangelog
+2026-02-19T18:07:28.294+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.ui                             : Running Changeset: db/migration/v-0.0.1/changelog_v-0-0-1_cumulative.xml::0::goodoker
+2026-02-19T18:07:28.302+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.changelog                      : SQL in file db/migration/v-0.0.1/create_table_users.sql executed
+2026-02-19T18:07:28.303+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.changelog                      : ChangeSet db/migration/v-0.0.1/changelog_v-0-0-1_cumulative.xml::0::goodoker ran successfully in 9ms
+2026-02-19T18:07:28.311+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.ui                             : Running Changeset: db/migration/v-0.0.1/changelog_v-0-0-1_cumulative.xml::1::goodoker
+2026-02-19T18:07:28.318+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.changelog                      : SQL in file db/migration/v-0.0.1/create_table_authorities.sql executed
+2026-02-19T18:07:28.320+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.changelog                      : ChangeSet db/migration/v-0.0.1/changelog_v-0-0-1_cumulative.xml::1::goodoker ran successfully in 9ms
+2026-02-19T18:07:28.326+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.ui                             : Running Changeset: db/migration/v-0.0.1/changelog_v-0-0-1_cumulative.xml::2::goodoker
+2026-02-19T18:07:28.337+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.changelog                      : SQL in file db/migration/v-0.0.1/create_table_users_authorities.sql executed
+2026-02-19T18:07:28.339+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.changelog                      : ChangeSet db/migration/v-0.0.1/changelog_v-0-0-1_cumulative.xml::2::goodoker ran successfully in 13ms
+2026-02-19T18:07:28.345+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.ui                             : Running Changeset: db/migration/v-0.0.1/changelog_v-0-0-1_cumulative.xml::3::goodoker
+2026-02-19T18:07:28.358+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.changelog                      : SQL in file db/migration/v-0.0.1/create_table_revoked_tokens.sql executed
+2026-02-19T18:07:28.360+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.changelog                      : ChangeSet db/migration/v-0.0.1/changelog_v-0-0-1_cumulative.xml::3::goodoker ran successfully in 13ms
+2026-02-19T18:07:28.367+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.ui                             : Running Changeset: db/migration/v-0.0.1/changelog_v-0-0-1_cumulative.xml::4::goodoker
+2026-02-19T18:07:28.375+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.changelog                      : SQL in file db/migration/v-0.0.1/fill_users_initial_data.sql executed
+2026-02-19T18:07:28.377+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.changelog                      : ChangeSet db/migration/v-0.0.1/changelog_v-0-0-1_cumulative.xml::4::goodoker ran successfully in 10ms
+2026-02-19T18:07:28.384+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.ui                             : Running Changeset: db/migration/v-0.0.1/changelog_v-0-0-1_cumulative.xml::5::goodoker
+2026-02-19T18:07:28.389+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.changelog                      : SQL in file db/migration/v-0.0.1/fill_authorities_initial_data.sql executed
+2026-02-19T18:07:28.390+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.changelog                      : ChangeSet db/migration/v-0.0.1/changelog_v-0-0-1_cumulative.xml::5::goodoker ran successfully in 6ms
+2026-02-19T18:07:28.394+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.ui                             : Running Changeset: db/migration/v-0.0.1/changelog_v-0-0-1_cumulative.xml::6::goodoker
+2026-02-19T18:07:28.400+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.changelog                      : SQL in file db/migration/v-0.0.1/fill_users_authorities_initial_data.sql executed
+2026-02-19T18:07:28.401+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.changelog                      : ChangeSet db/migration/v-0.0.1/changelog_v-0-0-1_cumulative.xml::6::goodoker ran successfully in 6ms
+2026-02-19T18:07:28.404+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.util                           : UPDATE SUMMARY
+2026-02-19T18:07:28.404+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.util                           : Run:                          7
+2026-02-19T18:07:28.404+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.util                           : Previously run:               0
+2026-02-19T18:07:28.405+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.util                           : Filtered out:                 0
+2026-02-19T18:07:28.405+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.util                           : -------------------------------
+2026-02-19T18:07:28.405+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.util                           : Total change sets:            7
+2026-02-19T18:07:28.405+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.util                           : Update summary generated
+2026-02-19T18:07:28.405+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.command                        : Update command completed successfully.
+2026-02-19T18:07:28.405+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.ui                             : Liquibase: Update has been successful. Rows affected: 13
+2026-02-19T18:07:28.408+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.lockservice                    : Successfully released change log lock
+2026-02-19T18:07:28.409+05:00  INFO 12788 --- [cloud_filestorage] [main] liquibase.command                        : Command execution complete
+2026-02-19T18:07:28.439+05:00  INFO 12788 --- [cloud_filestorage] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-02-19T18:07:28.442+05:00  INFO 12788 --- [cloud_filestorage] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-02-19T18:07:28.450+05:00  INFO 12788 --- [cloud_filestorage] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-19T18:07:28.451+05:00  INFO 12788 --- [cloud_filestorage] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-02-19T18:07:28.473+05:00  INFO 12788 --- [cloud_filestorage] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection org.postgresql.jdbc.PgConnection@722b4f64
+2026-02-19T18:07:28.474+05:00  INFO 12788 --- [cloud_filestorage] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-02-19T18:07:28.480+05:00  INFO 12788 --- [cloud_filestorage] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-2)']
+	Database driver: undefined/unknown
+	Database version: 18.2
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-02-19T18:07:28.520+05:00  INFO 12788 --- [cloud_filestorage] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-19T18:07:28.520+05:00  INFO 12788 --- [cloud_filestorage] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-19T18:07:28.549+05:00  INFO 12788 --- [cloud_filestorage] [main] r.n.d.c.service.RevokenTokenServiceImpl  : Revoked tokens set is empty
+2026-02-19T18:07:28.581+05:00 DEBUG 12788 --- [cloud_filestorage] [main] r.n.d.c.jwt.JwtAuthenticationFilter      : Filter 'jwtAuthenticationFilter' configured for use
+2026-02-19T18:07:28.647+05:00  WARN 12788 --- [cloud_filestorage] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-19T18:07:28.771+05:00  INFO 12788 --- [cloud_filestorage] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name userDetailsServiceImpl
+2026-02-19T18:07:28.956+05:00  INFO 12788 --- [cloud_filestorage] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 52458 (http) with context path '/'
+2026-02-19T18:07:28.959+05:00  INFO 12788 --- [cloud_filestorage] [main] r.n.d.c.LoginIntegrationTest             : Started LoginIntegrationTest in 3.486 seconds (process running for 17.765)
+2026-02-19T18:07:29.114+05:00  INFO 12788 --- [cloud_filestorage] [http-nio-auto-1-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-19T18:07:29.116+05:00  INFO 12788 --- [cloud_filestorage] [http-nio-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-02-19T18:07:29.116+05:00  INFO 12788 --- [cloud_filestorage] [http-nio-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-02-19T18:07:29.173+05:00  INFO 12788 --- [cloud_filestorage] [http-nio-auto-1-exec-1] r.n.d.c.controller.AuthController        : User    is trying to log in
+2026-02-19T18:07:29.175+05:00 ERROR 12788 --- [cloud_filestorage] [http-nio-auto-1-exec-1] r.n.d.c.advice.ExceptionHandlerAdvice    : Login is empty
+2026-02-19T18:07:29.214+05:00  INFO 12788 --- [cloud_filestorage] [http-nio-auto-1-exec-2] r.n.d.c.controller.AuthController        : User evgeny is trying to log in
+2026-02-19T18:07:29.288+05:00  INFO 12788 --- [cloud_filestorage] [http-nio-auto-1-exec-2] r.n.d.c.service.UserDetailsServiceImpl   : Loading data from database for user evgeny
+2026-02-19T18:07:29.393+05:00  INFO 12788 --- [cloud_filestorage] [http-nio-auto-1-exec-2] r.n.d.cloud_filestorage.jwt.JwtUtils     : Token for user evgeny with authorities [authority1, authority2] created
+2026-02-19T18:07:29.413+05:00  INFO 12788 --- [cloud_filestorage] [http-nio-auto-1-exec-2] r.n.d.c.controller.AuthController        : User evgeny logged in
+2026-02-19T18:07:29.752+05:00  INFO 12788 --- [cloud_filestorage] [main] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-02-19T18:07:29.780+05:00  INFO 12788 --- [cloud_filestorage] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-02-19T18:07:29.787+05:00  INFO 12788 --- [cloud_filestorage] [main] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-02-19T18:07:29.790+05:00  INFO 12788 --- [cloud_filestorage] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
+2026-02-19T18:07:29.795+05:00  INFO 12788 --- [cloud_filestorage] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
+2026-02-19T18:07:30.386+05:00  INFO 12788 --- [cloud_filestorage] [main] r.n.d.c.service.RevokenTokenServiceImpl  : Revoked tokens set is empty
+2026-02-19T18:07:30.388+05:00  INFO 12788 --- [cloud_filestorage] [main] r.n.d.c.service.RevokenTokenServiceImpl  : Token Revoked token was revoked
+2026-02-19T18:07:30.396+05:00  INFO 12788 --- [cloud_filestorage] [main] r.n.d.c.service.RevokenTokenServiceImpl  : Revoked tokens set is empty
+2026-02-19T18:07:30.397+05:00  INFO 12788 --- [cloud_filestorage] [main] r.n.d.c.service.RevokenTokenServiceImpl  : Token Revoked token was revoked
+2026-02-19T18:07:30.715+05:00  INFO 12788 --- [cloud_filestorage] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-02-19T18:07:30.716+05:00  INFO 12788 --- [cloud_filestorage] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-02-19T18:07:30.720+05:00  INFO 12788 --- [cloud_filestorage] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
